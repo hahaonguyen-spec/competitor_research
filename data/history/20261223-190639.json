@@ -1,0 +1,611 @@
+{
+  "generated_at": "2026-12-23T10:13:24+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "scan_health": {
+    "sources_total": 15,
+    "sources_ok": 6,
+    "sources_failed": 9,
+    "changed_sources": 1,
+    "new_signals": 3,
+    "failures": [
+      {
+        "id": "xm-vn-promotions",
+        "error": "('Received response with content-encoding: gzip, but failed to decode it.', error('Error -3 while decompressing data: incorrect header check'))"
+      },
+      {
+        "id": "xm-vn-loyalty",
+        "error": "('Received response with content-encoding: gzip, but failed to decode it.', error('Error -3 while decompressing data: incorrect header check'))"
+      },
+      {
+        "id": "hfm-ph-loyalty",
+        "error": "403 Client Error: Forbidden for url: https://www.hfm.com/int/tl/promotions/loyalty-program"
+      },
+      {
+        "id": "xm-ph-competitions",
+        "error": "403 Client Error: Forbidden for url: https://partners.xm.com/ph/social-competitions"
+      },
+      {
+        "id": "xm-th-competitions",
+        "error": "403 Client Error: Forbidden for url: https://partners.xm.com/th/social-competitions"
+      },
+      {
+        "id": "exness-bonus-policy",
+        "error": "403 Client Error: Forbidden for url: https://get.exness.help/hc/id/articles/8633840208540-Apakah-Exness-menawarkan-bonus"
+      },
+      {
+        "id": "bappebti-broker-list",
+        "error": "HTTPSConnectionPool(host='dev-sinergi.bappebti.go.id', port=443): Max retries exceeded with url: /pbk/menu-pialang (Caused by NameResolutionError(\"HTTPSConnection(host='dev-sinergi.bappebti.go.id', port=443): Failed to resolve 'dev-sinergi."
+      },
+      {
+        "id": "thai-sec-alerts",
+        "error": "403 Client Error: Forbidden for url: https://market.sec.or.th/public/idisc/en/InvestorAlert"
+      },
+      {
+        "id": "ph-sec-advisories",
+        "error": "HTTPSConnectionPool(host='appointment.sec.gov.ph', port=443): Max retries exceeded with url: /investors-education-and-information/advisories/ (Caused by NameResolutionError(\"HTTPSConnection(host='appointment.sec.gov.ph', port=443): Failed t"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "xm-vn-loyalty",
+      "brand": "XMTrading",
+      "market": "VN",
+      "kind": "promotion",
+      "platform": "Website",
+      "title": "Five-tier XMP loyalty program",
+      "url": "https://www.xmtrading.com/vn/promotions/loyalty-program",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "live",
+      "source_confidence": "official",
+      "funnel_stage": "Retention",
+      "signal_score": 94,
+      "summary": "Five tiers, up to 3x points, withdrawable balance, trading bonus and VIP rewards; XMP expires after one year.",
+      "takeaway": "Progressive tiers and reward choice can make delayed redemption more attractive.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "last_error": "('Received response with content-encoding: gzip, but failed to decode it.', error('Error -3 while decompressing data: incorrect header check'))"
+    },
+    {
+      "id": "hfm-ph-loyalty",
+      "brand": "HFM",
+      "market": "PH",
+      "kind": "promotion",
+      "platform": "Website",
+      "title": "Trading Rewards Loyalty Program | HFM",
+      "url": "https://www.hfm.com/int/tl/promotions/loyalty-program",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "live",
+      "source_confidence": "official",
+      "funnel_stage": "Activation + Retention",
+      "summary": "Road-to-Legend loyalty journey using TRP, missions, boosters and lifestyle rewards.",
+      "takeaway": "Use missions and progress visibility to create repeat engagement, not only prize appeal.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "content_hash": "ffa21c2eed2c8888b97b95ba6ed1d04d6a0437b96922f4f5d31da3dbe2922fa7",
+      "changed": false,
+      "http_status": 200,
+      "signal_score": 92,
+      "last_error": "403 Client Error: Forbidden for url: https://www.hfm.com/int/tl/promotions/loyalty-program"
+    },
+    {
+      "id": "xm-vn-promotions",
+      "brand": "XMTrading",
+      "market": "VN",
+      "kind": "promotion",
+      "platform": "Website",
+      "title": "XMTrading promotion ecosystem",
+      "url": "https://www.xmtrading.com/vn/promotions",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "live",
+      "source_confidence": "official",
+      "funnel_stage": "Acquisition + Retention",
+      "signal_score": 91,
+      "summary": "Competition, loyalty points and referral mechanics are presented together on the localized promotion hub.",
+      "takeaway": "Build an always-on promotion ecosystem instead of relying on a single deposit bonus.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "last_error": "('Received response with content-encoding: gzip, but failed to decode it.', error('Error -3 while decompressing data: incorrect header check'))"
+    },
+    {
+      "id": "xm-ph-competitions",
+      "brand": "XM",
+      "market": "PH",
+      "kind": "social_campaign",
+      "platform": "Partner / Social",
+      "title": "Weekly demo, daily and crypto competitions",
+      "url": "https://partners.xm.com/ph/social-competitions",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "live",
+      "source_confidence": "official",
+      "funnel_stage": "Acquisition + Activation",
+      "signal_score": 89,
+      "summary": "Free weekly demo competitions, paid daily arenas and weekend crypto competitions are distributed through partners.",
+      "takeaway": "Use a demo challenge to activate education leads before asking for an FTD.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "last_error": "403 Client Error: Forbidden for url: https://partners.xm.com/ph/social-competitions"
+    },
+    {
+      "id": "xm-th-competitions",
+      "brand": "XM",
+      "market": "TH",
+      "kind": "social_campaign",
+      "platform": "Partner / Social",
+      "title": "Localized Thai trading competitions",
+      "url": "https://partners.xm.com/th/social-competitions",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "live",
+      "source_confidence": "official",
+      "funnel_stage": "Acquisition + Activation",
+      "signal_score": 87,
+      "summary": "Thai-language partner campaign focuses on recurring participation, skills and leaderboard recognition.",
+      "takeaway": "Pair local-language education with a repeatable community competition format.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "last_error": "403 Client Error: Forbidden for url: https://partners.xm.com/th/social-competitions"
+    },
+    {
+      "id": "vantage-world-cup-social-2026",
+      "brand": "Vantage",
+      "market": "SEA",
+      "kind": "social_campaign",
+      "platform": "Social",
+      "title": "World Cup social activity based on liking and sharing an official promotion post; ended 15 July 2026.",
+      "url": "https://www.vantagemarkets.com/pdf/own-the-moment-world-cup-2026-social-activity-tnc-June2026.pdf",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "ended",
+      "source_confidence": "official",
+      "funnel_stage": "Awareness + Engagement",
+      "summary": "World Cup social activity based on liking and sharing an official promotion post; ended 15 July 2026.",
+      "takeaway": "Event-led social mechanics can lift reach, but campaign expiry must be visible in reporting.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "content_hash": "874d678cd60e1f4332a7f5574f00b48a281a07f4040c246dd2ed977955a75197",
+      "changed": false,
+      "http_status": 200,
+      "signal_score": 72
+    },
+    {
+      "id": "thai-sec-alerts",
+      "brand": "Regulator",
+      "market": "TH",
+      "kind": "compliance",
+      "platform": "Thai SEC",
+      "title": "Investor Alert",
+      "url": "https://market.sec.or.th/public/idisc/en/InvestorAlert",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "monitor",
+      "source_confidence": "official",
+      "funnel_stage": "Risk control",
+      "summary": "Official Thai investor-alert register for unauthorized investment and derivative activity.",
+      "takeaway": "Validate solicitation rights before adapting an offshore broker campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "content_hash": "f65c586b0f9a81d0e0b293fc6d4a53b778834a72daafe6bf95d1b22199518663",
+      "changed": true,
+      "http_status": 200,
+      "signal_score": 70,
+      "last_error": "403 Client Error: Forbidden for url: https://market.sec.or.th/public/idisc/en/InvestorAlert"
+    },
+    {
+      "id": "ph-sec-advisories",
+      "brand": "Regulator",
+      "market": "PH",
+      "kind": "compliance",
+      "platform": "Philippines SEC",
+      "title": "Advisories - Securities and Exchange Commission Appointment System",
+      "url": "https://appointment.sec.gov.ph/investors-education-and-information/advisories/",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "monitor",
+      "source_confidence": "official",
+      "funnel_stage": "Risk control",
+      "summary": "Official Philippines SEC advisories, including historical forex and investment-solicitation warnings.",
+      "takeaway": "Treat affiliate recruitment and public solicitation as high-risk until Legal confirms the entity route.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "content_hash": "516e43a3ca3ef6cca5251739f032ffccce40ee728f5420335181289e47baa396",
+      "changed": false,
+      "http_status": 200,
+      "signal_score": 70,
+      "last_error": "HTTPSConnectionPool(host='appointment.sec.gov.ph', port=443): Max retries exceeded with url: /investors-education-and-information/advisories/ (Caused by NameResolutionError(\"HTTPSConnection(host='appointment.sec.gov.ph', port=443): Failed t"
+    },
+    {
+      "id": "vn-mps-investment-warning",
+      "brand": "Regulator",
+      "market": "VN",
+      "kind": "compliance",
+      "platform": "Vietnam MPS",
+      "title": "Cảnh báo các phương thức, thủ đoạn dụ dỗ người dân tham gia đầu tư tài chính, sàn chứng khoán ảo, tiền ảo trên không gian mạng",
+      "url": "https://mps.gov.vn/hoi-dap/chi-tiet-cau-hoi/5c8ecbf0-d6c1-411f-ba77-73d27e9c0535?page=%2F",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "monitor",
+      "source_confidence": "official",
+      "funnel_stage": "Risk control",
+      "summary": "Vietnamese authority warning about online financial and virtual-investment solicitation tactics.",
+      "takeaway": "Use trust proof and education; avoid guaranteed-profit language and unverifiable social proof.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "content_hash": "ce0f69705d06531d6bba2a2b058b6ff52fe77407b9cb13600280badb31620b65",
+      "changed": true,
+      "http_status": 200,
+      "signal_score": 70
+    },
+    {
+      "id": "exness-bonus-policy",
+      "brand": "Exness",
+      "market": "SEA",
+      "kind": "positioning",
+      "platform": "Help Centre",
+      "title": "Apakah Exness menawarkan bonus? – Pusat Bantuan Exness",
+      "url": "https://get.exness.help/hc/id/articles/8633840208540-Apakah-Exness-menawarkan-bonus",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "status": "monitor",
+      "source_confidence": "official",
+      "funnel_stage": "Trust + Acquisition",
+      "summary": "Exness states it does not offer joining, deposit or trading bonuses and instead highlights partner economics.",
+      "takeaway": "Trading conditions, withdrawal experience and trust can outperform bonus-led positioning.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "content_hash": "ac0cd39645bfd654c970cce730dd9717e9617e1a392bd21668a5e7c474c15406",
+      "changed": false,
+      "http_status": 200,
+      "signal_score": 60,
+      "last_error": "403 Client Error: Forbidden for url: https://get.exness.help/hc/id/articles/8633840208540-Apakah-Exness-menawarkan-bonus"
+    },
+    {
+      "id": "news-0bd2eb1b0c44",
+      "brand": "Industry signal",
+      "market": "ID",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "zForex mengumumkan giveaway kredit trading $100 untuk 10 trader - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG9JclZ6eDB5NEo5SW0tNFFHdkNXZjZxNzhOSHlwVVUyRzA1Y2toN2V1SG1rdk9jWEZMY3JuYWEzRWFwY3JSYzVvakh2dE9XZlhjb2lGejNxRnhKZmxfUE4zWEgzcU9MeFpWZDhBZ3V2VDBYVXRweE53WTBxenVkR1RGX0E5Vk1GcHU1dEE4RHd2ZmRHOEx5NUlxTjg0ZDFLckNuWg?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-22T18:43:33+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-66cbe03c13e8",
+      "brand": "Industry signal",
+      "market": "PH",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "Philippines: Is growth likely past its low point? - HSBC - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeGpFYXp1VnFHUzl3RlBfTkFnWUtjUl9jb1RmdFFiQlozV1VGOWV0WjJnaDAwM1hqdjlzNE9aQlhTa0JCS0dkU2VjRVNyNHZhNXA0cXBOeTE3cS1xYlFjUUp5MFI1TlJtbzczazNBczZscTlDQnc3dXhiMVRjNEhkWjFvNWpNRmI5ZW5MZ2lTZk5VcnZpcnAzN08zeXRhT1hac0NqekpzbUtQVVdBd1kyUUR2bUF4YnNLWlhxMDBR?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-22T18:21:09+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-ac0d18d9bcca",
+      "brand": "Industry signal",
+      "market": "PH",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "Toyota Motor Philippines offers December cash savings of up to ₱230,000 - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY1BIM3pvemVFN3RUSklHS1VkTV9PRG14ZWc2Z0xZX29lZXRudF9Kb0NnWGdzVXE3MTAtUURQQTkyMUtyNmFqSTIwNU40XzNXUDl0REJRdTFwMUdHTXZpSjF1M1pNT0RoeUUzNjFxODRwczF5U3U0dm1KZUJqU2NOTTBVQ2pZRGFDbVdVck1NS0JmdDdSZkpqeU81RQ?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-22T10:10:36+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-1b40c673ab30",
+      "brand": "Industry signal",
+      "market": "ID",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "Tokocrypto mengonfirmasi hari terakhir promosi BARD Cashback Phase 3 - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGhQNWdFdC0yajlUV0E3NGItd2tndUVvT2UwVFM3SnUzZk9uLXlPb05xdEk1N2tPVk5jR0Q5R05DSHFwWHpxVWhxelhnWnczQ0hfTDZ4UDFGM2U2US0wZWQ3M1FadjU5NzhZQ1UyV3ZhdWtSQ1p0MnQ5eTRta3dwOGNELThVMjMtX0pyZ2pwQzYwMWF4aFo2SHFxRURiRkp4WlE?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-22T07:42:29+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-a92bf6b84656",
+      "brand": "Industry signal",
+      "market": "ID",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "KuCoin menggelar kontes Holiday Edition di seluruh platform dengan total hadiah yang memecahkan rekor - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDVrR1lEaGFmVE16ajQ2MVBEa3RZM3RlVF93U19Pb3NvaGV4cUU1LWRuTHMzck01OEFGUW5WSWhxemdNNzN1N0R6TklIandKRDBnNHdFQVNHS1dxTGRabEFyRERPVUhLeV9zdEVxMVN2Z1cyblppVUJ3bnRkUWV1RDNGb0E5azVmZHZMWEJGTU9GcHJyWmdsMmJtcEdYbzhDLXc?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-22T07:23:31+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-34d736bc6745",
+      "brand": "Industry signal",
+      "market": "ID",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "Evest mengumumkan kampanye terbatas yang menawarkan bonus hingga 100% dan rabat biaya 35% - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjdVei0taG93c1JzMjRyMXNUMzd6ckV1NmZXZFNuYW5TTWlLMW1fUEt2RFMyd1B3dGUzdEkxSm5JUTRsV1g4V1lZYkE1RjZrSXQtVG1zd3hqTlJja3pIZkVhSGZJTmFWZG1JRkpkdzlHQmNUMUdvQnYyS2VlU1Roa3JHMnZhZmp5MFVjY2pDcTJESHRXaHgtcHN5RXBXcGpXNW5V?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-19T19:02:32+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-195f79fbaca4",
+      "brand": "Industry signal",
+      "market": "PH",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "FreshForex launches New Year promotion with trading bonuses and prizes - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWJmNDNRajMyNjJJRVRuVUVkdVVDcXM0NzFHOUd0TDlWZ1N6N3BiT3VWeHVYenE2LVhWTEoxa0RlYjMySlRPRF9QUW1NZnhmS0tvSU9vdWthRUxNQlVFak5jNjJSMmtQVWI4b3ZrTUlXU1lGM0pNZ2lyWjRiNGMzZmtuaUIzaUZ4NjR3NFB3?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-18T18:50:25+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-a4f09fb5db2c",
+      "brand": "Industry signal",
+      "market": "ID",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "KuCoin mengumumkan kampanye berburu harta karun KuKu untuk trader Futures - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcXU2eXA5TjJGZzhKWVh0VkFnMVBIQ1gyZ2xsaXJmYWdUNVlmalpCbGxRQndyOC1Qa3lSZFQ3UnNRSkFESDh1bHZzOXFJM0k0MXk0T0Z1Wk1TUm5OSVpSbEp3dm8ycDNuVkxkOVlUSGdNM1V6SFVCV2xUa2hjTXJGWU5faHg4ZGpGY3JraVQ0S0JnQ0llLVp6bmxuTlFmV3Z1?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-18T07:32:38+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-0028d8df0c9b",
+      "brand": "Industry signal",
+      "market": "ID",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "XBTFX mengumumkan promosi Christmas Cashback Bonus dengan cashback hingga $500 - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVWpwXzNaWUFJUk5vbTBaanJfVjVzRWRvblItamV2RE9yblNzeHFUNHM2dmhTU1ZETnhySXZXcDJjQ1RVd0o5c2Zub3Y3QV8xSUR6cmVxNDNkNnQtazJ1V29rVlB0YXhnVXItVkl2UjUwMGp5aDZxRnVZQXNvRnA2cWxPWkNfcjZ3RGJURFYzVTl2cEl2QTVzOTJyaVhES1ZKNHNxby1B?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-18T07:14:38+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-e960473e6e39",
+      "brand": "Industry signal",
+      "market": "ID",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "Bitget meluncurkan promosi Cash+ terbatas dengan APR hingga 9,5% bagi trader futures - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaEFjWlREMWpEdHZYVWI1MkRoNXlPNzUtUjgyM2x2X0NtNzBHZ2YtVzdHYVVYQ25FNkxkYkhYaE93ZHRzX0xMcXhScEV4RUlQY2Y1V05rY25ON3p3VEJndkM5YnJURGFyeGVxdzVlaGxraG9lMUs1ZEFGU3FlbVR4eGZ4bWFxS1pHODJ1N1lSRnA2Z04wQUQtQ2xxeUkyWUNVQmtCLWE0aw?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-17T11:13:28+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-d2b26e2f3785",
+      "brand": "Industry signal",
+      "market": "ID",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "Belanja promosi bank besar Indonesia berbeda arah saat pertumbuhan simpanan melambat - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG5pX0hLWUl6cDBlZE9RMkl0cEI3UE9UTHV6OHJTS0FVRk81dHpuVmotOFRSWURuMURmajhmbzIyMFFhSFlScDZzS3VVYTB5Rmc1TTR2dzZnTEkzaEhSMTRYRjh0Yl9OcDg1THZqX3VKQmtVZ3I4SVBsNGM3czVZLWcxYkRXZEFiUHhTNWFMS3htdURXeWVMVHZmLUhJR01IX2VxOExIa0VyTzg5OHc?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-16T13:35:34+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    },
+    {
+      "id": "news-4296879957f4",
+      "brand": "Industry signal",
+      "market": "PH",
+      "kind": "news_signal",
+      "platform": "News RSS",
+      "title": "AED to PHP Rate Today: UAE Dirham Near ₱17.47 Ahead of Philippine Rate Decision - Markets.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWX1lYLUNUZ2lNOUptOFlBSEcyYXBoOTNPRmNncnplZ0pDemtPSmtBOFl0Q1Fob2N1dDkxWTR6MldKU3VqdVAzMFRpdXZIbHF4TXFXcFlreXBvWXdLQ25tUEhjeFgtSm4tYi1RbExyc0d1czZfOWVZUUpB?oc=5",
+      "observed_at": "2026-12-23T10:13:24+07:00",
+      "published_at": "2026-12-14T23:01:00+07:00",
+      "status": "unverified",
+      "source_confidence": "secondary",
+      "funnel_stage": "Market monitoring",
+      "summary": "Secondary-source signal. Open and validate against the broker's official page before using it in a decision.",
+      "takeaway": "Verify official entity, market eligibility and terms before classifying the campaign.",
+      "metrics": {
+        "views": null,
+        "reactions": null,
+        "comments": null,
+        "shares": null
+      },
+      "signal_score": 45
+    }
+  ],
+  "strategies": [
+    {
+      "name": "Local Market Intelligence Studio",
+      "horizon": "0–30 days",
+      "owner": "Regional Marketing + Local PIC",
+      "objective": "Turn observed competitor signals into localized content and landing-page tests.",
+      "kpis": [
+        "CPQL",
+        "KYC rate",
+        "Qualified lead rate"
+      ],
+      "decision": "Approve one 30-day content pilot per priority market."
+    },
+    {
+      "name": "Activation & Retention Missions",
+      "horizon": "30–60 days",
+      "owner": "CRM + Product + Compliance",
+      "objective": "Test mission-based onboarding and progressive rewards against a non-incentivized cohort.",
+      "kpis": [
+        "FTD to Active",
+        "D30 retention",
+        "Contribution margin"
+      ],
+      "decision": "Confirm reward ceiling and fraud controls."
+    },
+    {
+      "name": "Creator & IB Governance Engine",
+      "horizon": "45–90 days",
+      "owner": "Partnerships + Compliance",
+      "objective": "Give partners approved claims, templates, tracking links and a quality scorecard.",
+      "kpis": [
+        "Qualified FTD",
+        "Active client rate",
+        "Margin by partner"
+      ],
+      "decision": "Assign partner-data owner and review cadence."
+    }
+  ]
+}
